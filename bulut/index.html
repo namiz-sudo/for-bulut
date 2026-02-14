@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Happy Valentine bulut</title>
+  <style></style>
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+
+  <div class="container">
+    <h1>Press here Bulut-kun 💖</h1>
+    <button onclick="openLetter()">Happy Valentine 💌</button>
+  </div>
+
+  <div class="letter" id="letter">
+    <h2>My Dad Corleone 💕</h2>
+    <p>
+      Hey cutiee (daddy)💗<br><br>
+      bulut hello ml 💖, happy valentine day man i love u as much as brother like u are my brother theres
+      no one i cld belive as much as i belive to u. thanks for being here with me, i wish u will have evreything
+      good in life. (IF ONLY I WAS A GIRL MAN I WLD BE ON U DICK ALL TIME)
+    </p>
+    <button class="close-btn" onclick="closeLetter()">Close 💗</button>
+  </div>
+
+  <script>
+    function openLetter() {
+      document.getElementById("letter").classList.add("show");
+    }
+
+    function closeLetter() {
+      document.getElementById("letter").classList.remove("show");
+    }
+
+ 
+    setInterval(() => {
+      const heart = document.createElement("div");
+      heart.classList.add("heart");
+      heart.innerHTML = "❤";
+      heart.style.left = Math.random() * 100 + "vw";
+      heart.style.fontSize = Math.random() * 20 + 15 + "px";
+      document.body.appendChild(heart);
+
+      setTimeout(() => {
+        heart.remove();
+      }, 6000);
+    }, 300);
+  </script>
+
+</body>
+</html>
